@@ -1,6 +1,4 @@
 *.py
-*.csv
-*.xlsx
+input_files
 *old*
-table.html
 *test*

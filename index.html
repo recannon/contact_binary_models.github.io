@@ -1,395 +1,292 @@
 <!DOCTYPE html>
 <html>
+
 <head>
   <meta charset="utf-8">
   <title>Contact Binary Models</title>
   <link rel="stylesheet" href="https://cdn.datatables.net/2.3.8/css/dataTables.dataTables.css">
 </head>
+
 <body>
   <h1>Contact Binary Models</h1>
-  This page is maintained by Richard Cannon (<a href="mailto:richard.cannon@ed.ac.uk">richard.cannon@ed.ac.uk</a>). 
+  This page is maintained by Richard Cannon (<a href="mailto:richard.cannon@ed.ac.uk">richard.cannon@ed.ac.uk</a>).
   Please reach out if any models have been missed, or information is incorrect.
   <br>
-  This table is a simplified version of the table in <a href="https://doi.org/10.1093/mnras/staf371">Cannon et al. (2025)</a>.
+  This table is a simplified version of the table in <a href="https://doi.org/10.1093/mnras/staf371"> Cannon et al. (2025) </a>.
   <br><br>
   All non-shape information is taken from the shape publication papers, unless reference is given otherwise as a hyperlink.
   Shape information (DEEVE, D_eff, etc.) is recalculated from the model files.
   <br><br>
   Last updated 09/07/2026.
   <br><br>
-  <label>
-  <input type="checkbox" id="show-published" checked>
-  Show published models
-  </label>
-  <label>
-  <input type="checkbox" id="show-unpublished">
-  Show unpublished models
-  </label>
+  <label> <input type="checkbox" id="show-published" checked> Show published models </label>
+  <label> <input type="checkbox" id="show-unpublished"> Show unpublished models </label>
   <br>
-  <label>
-  <input type="checkbox" id="show-radar" checked>
-  Observed by radar
-  </label>
-  <label>
-  <input type="checkbox" id="show-spacecraft" checked>
-  Observed by spacecraft
-  </label>
+  <label> <input type="checkbox" id="show-radar" checked> Observed by radar </label>
+  <label> <input type="checkbox" id="show-spacecraft" checked> Observed by spacecraft </label>
   <br>
   <table id="data-table" class="display">
     <thead>
-            <tr>
-                <th>Name</th>
-                <th>Dynamic Class</th>
-                <th>Spectral Type</th>
-                <th>DEEVE_2a [km]</th>
-                <th>D_eq [km]</th>
-                <th>P [h]</th>
-                <th>Model_File</th>
-                <th>Publication</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr model-published="true"
-            radar-observed="true">
-                <td>(388188) 2006 DP14</td>
-                <td>NEA</td>
-                <td>X</td>
-                <td>0.52</td>
-                <td>0.26</td>
-                <td>5.7860</td>
-                <td><a href="model_files/2006dp14_Cannon.obj">Download File</a></td>
-                <td><a href="https://doi.org/10.1093/mnras/staf371">Cannon et al. (2025)</a></td>
-            </tr>
-            <tr model-published="true"
-            radar-observed="true">
-                <td>(275677) 2000 RS11</td>
-                <td>NEA</td>
-                <td>Sa</td>
-                <td>4.04</td>
-                <td>3.50</td>
-                <td>4.445</td>
-                <td><a href="model_files/2000rs11_Cannon.obj">Download File</a></td>
-                <td><a href="https://doi.org/10.1093/mnras/stag543">Cannon et al. (2026)</a></td>
-            </tr>
-            <tr model-published="true"
-            radar-observed="true">
-                <td>(85990) 1999 JV6</td>
-                <td>NEA</td>
-                <td>Xk</td>
-                <td>0.78</td>
-                <td>0.44</td>
-                <td>6.536787</td>
-                <td><a href="model_files/1999jv6_Rozek.obj">Download File</a></td>
-                <td><a href="https://doi.org/10.1051/0004-6361/201936302">Rozek et al. (2019)</a></td>
-            </tr>
-            <tr model-published="true"
-            radar-observed="true">
-                <td>(68346) 2001 KZ66</td>
-                <td>NEA</td>
-                <td>S</td>
-                <td>1.58</td>
-                <td>0.80</td>
-                <td>4.985997</td>
-                <td><a href="model_files/2001kz66_Zegmott.obj">Download File</a></td>
-                <td><a href="https://doi.org/10.1093/mnras/stab2476">Zegmott et al. (2021)</a></td>
-            </tr>
-            <tr model-published="false"
-            radar-observed="true">
-                <td>2024 ON</td>
-                <td>NEA</td>
-                <td>--</td>
-                <td>--</td>
-                <td>--</td>
-                <td>--</td>
-                <td>--</td>
-                <td><a href="https://meetingorganizer.copernicus.org/EPSC-DPS2025/EPSC-DPS2025-1068.html">Cannon et al. (2026)</a></td>
-            </tr>
-            <tr model-published="true"
-            radar-observed="true">
-                <td>(4769) Castalia</td>
-                <td>NEA</td>
-                <td>S <a href="https://doi.org/10.1051/0004-6361/202243587">(ref)</a></td>
-                <td>1.73</td>
-                <td>1.08</td>
-                <td>4.07</td>
-                <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here</a></td>
-                <td><a href="https://www.science.org/doi/10.1126/science.263.5149.940">Hudson & Ostro (1994)</a></td>
-            </tr>
-            <tr model-published="true"
-            radar-observed="true">
-                <td>(2063) Bacchus</td>
-                <td>NEA</td>
-                <td>Q / C</td>
-                <td>1.12</td>
-                <td>0.67</td>
-                <td>15</td>
-                <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here (1 lobe)</a></td>
-                <td><a href="https://doi.org/10.1006/icar.1999.6094">Benner et al. (1999)</a></td>
-            </tr>
-            <tr model-published="true"
-            radar-observed="true">
-                <td>(4486) Mithra</td>
-                <td>NEA</td>
-                <td>S <a href="https://doi.org/10.1016/j.icarus.2018.12.035">(ref)</a></td>
-                <td>2.56</td>
-                <td>1.69</td>
-                <td>67.5</td>
-                <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here</a></td>
-                <td><a href="https://doi.org/10.1016/j.icarus.2010.01.035">Brozovic et al. (2011)</a></td>
-            </tr>
-            <tr model-published="true"
-            radar-observed="true">
-                <td>(1981) Midas</td>
-                <td>NEA</td>
-                <td>V</td>
-                <td>3.59</td>
-                <td>1.77</td>
-                <td>5.2216</td>
-                <td><a href="model_files/Midas_McGlasson.obj">Download File</a></td>
-                <td><a href="https://iopscience.iop.org/article/10.3847/PSJ/ac4963">McGlasson et al. (2022)</a></td>
-            </tr>
-            <tr model-published="true"
-            radar-observed="true">
-                <td>(216) Kleopatra</td>
-                <td>MBA</td>
-                <td>M</td>
-                <td>310</td>
-                <td>122</td>
-                <td>5.38528</td>
-                <td><a href="https://echo.jpl.nasa.gov/asteroids/shapes/shapes.html">Available Here</a></td>
-                <td><a href="https://doi.org/10.1016/j.icarus.2018.04.002">Shepard et al. (2018)</a></td>
-            </tr>
-            <tr model-published="false"
-            spacecraft-observed="true">
-                <td>(52246) Donaldjohanson</td>
-                <td>MBA</td>
-                <td>C</td>
-                <td>--</td>
-                <td>4.80 (estimated)</td>
-                <td>252 (NPA)</td>
-                <td>Not Public</td>
-                <td><a href="https://www.science.org/doi/10.1126/science.aec0503">Marchi et al. (2026)</a></td>
-            </tr>
-            <tr model-published="false"
-            spacecraft-observed="true">
-                <td>(152830) Dinkinesh I Selam</td>
-                <td>MBA</td>
-                <td>S</td>
-                <td>--</td>
-                <td>--</td>
-                <td>52.67</td>
-                <td>--</td>
-                <td><a href="https://www.nature.com/articles/s41586-024-07378-0">Levison et al. (2024)</a></td>
-            </tr>
-            <tr model-published="true"
-            spacecraft-observed="true">
-                <td>(486958) Arrokoth</td>
-                <td>KBO</td>
-                <td>--</td>
-                <td>38.0</td>
-                <td>19.9</td>
-                <td>15.938</td>
-                <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here</a></td>
-                <td>Porter et al. (2024)</td>
-            </tr>
-            <tr model-published="true"
-            radar-observed="true" spacecraft-observed="true">
-                <td>(4179) Toutatis</td>
-                <td>NEA</td>
-                <td>S</td>
-                <td>4.25</td>
-                <td>2.44</td>
-                <td>178 (NPA)</td>
-                <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here (Radar model)</a></td>
-                <td><a href="https://doi.org/10.1016/S0019-1035(02)00042-8">Hudson et al. (2003)</a></td>
-            </tr>
-            <tr model-published="false"
-            spacecraft-observed="true">
-                <td>(98943) Torifune</td>
-                <td>NEA</td>
-                <td>S <a href="https://doi.org/10.1051/0004-6361/202243587">(ref)</a></td>
-                <td>--</td>
-                <td>--</td>
-                <td>--</td>
-                <td>--</td>
-                <td><a href="https://www.jaxa.jp/press/2026/07/20260706-3_j.html">JAXA (2026)</a></td>
-            </tr>
-            <tr model-published="true"
-            radar-observed="true">
-                <td>(8567) 1996 HW1</td>
-                <td>NEA</td>
-                <td>Sx</td>
-                <td>4.20</td>
-                <td>2.02</td>
-                <td>8.76243</td>
-                <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here</a></td>
-                <td><a href="https://doi.org/10.1016/j.icarus.2011.02.019">Magri et al. (2011)</a></td>
-            </tr>
-            <tr model-published="true"
-            radar-observed="true" spacecraft-observed="true">
-                <td>(25143) Itokawa</td>
-                <td>NEA</td>
-                <td>S <a href="https://doi.org/10.1016/j.icarus.2004.07.022">(ref)</a></td>
-                <td>0.59</td>
-                <td>0.32</td>
-                <td>12.1323789</td>
-                <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here (Gaskell model)</a></td>
-                <td><a href="https://www.science.org/doi/10.1126/science.1126574">Demura et al. (2006)</a></td>
-            </tr>
-            <tr model-published="false"
-            radar-observed="true">
-                <td>(85989) 1999 JD6</td>
-                <td>NEA</td>
-                <td>K</td>
-                <td>3.17</td>
-                <td>1.45</td>
-                <td>7.6643464</td>
-                <td>Not Public</td>
-                <td>Marshall (2017) Thesis</td>
-            </tr>
-            <tr model-published="true"
-            spacecraft-observed="true">
-                <td>67P/Churyumov–Gerasimenko</td>
-                <td>Comet</td>
-                <td>--</td>
-                <td>4.68</td>
-                <td>3.30</td>
-                <td>--</td>
-                <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here</a></td>
-                <td><a href="https://doi.org/10.1051/0004-6361/201731798">Preusker et al. (2017)</a></td>
-            </tr>
-            <tr model-published="true"
-            spacecraft-observed="true">
-                <td>103P/Hartley 2</td>
-                <td>Comet</td>
-                <td>--</td>
-                <td>2.57</td>
-                <td>1.15</td>
-                <td>16</td>
-                <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here</a></td>
-                <td><a href="https://doi.org/10.1016/j.icarus.2012.05.034">Thomas et al. (2013)</a></td>
-            </tr>
-            <tr model-published="false"
-            radar-observed="true">
-                <td>(11066) Sigurd</td>
-                <td>NEA</td>
-                <td>S <a href="https://doi.org/10.1051/0004-6361/202243587">(ref)</a></td>
-                <td>4.46 </td>
-                <td>2.14</td>
-                <td>8.4958</td>
-                <td>Not Public</td>
-                <td><a href="https://doi.org/10.1093/mnras/staf371">Cannon et al. (2025)</a></td>
-            </tr>
-            <tr model-published="false"
-            radar-observed="true">
-                <td>(523804) 2000 YF29</td>
-                <td>NEA</td>
-                <td>--</td>
-                <td>0.42 </td>
-                <td>0.3</td>
-                <td>6.14</td>
-                <td>Not Public</td>
-                <td><a href="https://doi.org/10.1093/mnras/staf371">Cannon et al. (2025)</a></td>
-            </tr>
-            <tr model-published="false"
-            radar-observed="true">
-                <td>2004 XL14</td>
-                <td>NEA</td>
-                <td>--</td>
-                <td>0.30</td>
-                <td>0.21</td>
-                <td>17.0</td>
-                <td>Not Public</td>
-                <td><a href="https://doi.org/10.1093/mnras/staf371">Cannon et al. (2025)</a></td>
-            </tr>
-            <tr model-published="false"
-            radar-observed="true">
-                <td>8P/Tuttle</td>
-                <td>NEA</td>
-                <td>--</td>
-                <td>--</td>
-                <td>10</td>
-                <td>--</td>
-                <td>Not Public</td>
-                <td><a href="https://doi.org/10.1016/j.icarus.2009.12.026">Harmon et al. (2010)</a></td>
-            </tr>
-        </tbody>
+      <tr>
+        <th>Name</th>
+        <th>Dynamic Class</th>
+        <th>Spectral Type</th>
+        <th>DEEVE_2a [km]</th>
+        <th>D_eq [km]</th>
+        <th>P [h]</th>
+        <th>Model File</th>
+        <th>Publication</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr model-published="true" radar-observed="true">
+        <td>(388188) 2006 DP14</td>
+        <td>NEA</td>
+        <td>X</td>
+        <td>0.52</td>
+        <td>0.26</td>
+        <td>5.7860</td>
+        <td><a href="model_files/2006dp14_Cannon.obj">Download File</a></td>
+        <td><a href="https://doi.org/10.1093/mnras/staf371">Cannon et al. (2025)</a></td>
+      </tr>
+      <tr model-published="true" radar-observed="true">
+        <td>(275677) 2000 RS11</td>
+        <td>NEA</td>
+        <td>Sa</td>
+        <td>4.04</td>
+        <td>3.50</td>
+        <td>4.445</td>
+        <td><a href="model_files/2000rs11_Cannon.obj">Download File</a></td>
+        <td><a href="https://doi.org/10.1093/mnras/stag543">Cannon et al. (2026)</a></td>
+      </tr>
+      <tr model-published="true" radar-observed="true">
+        <td>(85990) 1999 JV6</td>
+        <td>NEA</td>
+        <td>Xk</td>
+        <td>0.78</td>
+        <td>0.44</td>
+        <td>6.536787</td>
+        <td><a href="model_files/1999jv6_Rozek.obj">Download File</a></td>
+        <td><a href="https://doi.org/10.1051/0004-6361/201936302">Rozek et al. (2019)</a></td>
+      </tr>
+      <tr model-published="true" radar-observed="true">
+        <td>(68346) 2001 KZ66</td>
+        <td>NEA</td>
+        <td>S</td>
+        <td>1.58</td>
+        <td>0.80</td>
+        <td>4.985997</td>
+        <td><a href="model_files/2001kz66_Zegmott.obj">Download File</a></td>
+        <td><a href="https://doi.org/10.1093/mnras/stab2476">Zegmott et al. (2021)</a></td>
+      </tr>
+      <tr model-published="false" radar-observed="true">
+        <td>2024 ON</td>
+        <td>NEA</td>
+        <td>--</td>
+        <td>--</td>
+        <td>--</td>
+        <td>--</td>
+        <td>--</td>
+        <td><a href="https://meetingorganizer.copernicus.org/EPSC-DPS2025/EPSC-DPS2025-1068.html">Cannon et al.
+            (2026)</a></td>
+      </tr>
+      <tr model-published="true" radar-observed="true">
+        <td>(4769) Castalia</td>
+        <td>NEA</td>
+        <td>S <a href="https://doi.org/10.1051/0004-6361/202243587">(ref)</a></td>
+        <td>1.73</td>
+        <td>1.08</td>
+        <td>4.07</td>
+        <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here</a></td>
+        <td><a href="https://www.science.org/doi/10.1126/science.263.5149.940">Hudson & Ostro (1994)</a></td>
+      </tr>
+      <tr model-published="true" radar-observed="true">
+        <td>(2063) Bacchus</td>
+        <td>NEA</td>
+        <td>Q / C</td>
+        <td>1.12</td>
+        <td>0.67</td>
+        <td>15</td>
+        <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here (1 lobe)</a></td>
+        <td><a href="https://doi.org/10.1006/icar.1999.6094">Benner et al. (1999)</a></td>
+      </tr>
+      <tr model-published="true" radar-observed="true">
+        <td>(4486) Mithra</td>
+        <td>NEA</td>
+        <td>S <a href="https://doi.org/10.1016/j.icarus.2018.12.035">(ref)</a></td>
+        <td>2.56</td>
+        <td>1.69</td>
+        <td>67.5</td>
+        <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here</a></td>
+        <td><a href="https://doi.org/10.1016/j.icarus.2010.01.035">Brozovic et al. (2011)</a></td>
+      </tr>
+      <tr model-published="true" radar-observed="true">
+        <td>(1981) Midas</td>
+        <td>NEA</td>
+        <td>V</td>
+        <td>3.59</td>
+        <td>1.77</td>
+        <td>5.2216</td>
+        <td><a href="model_files/Midas_McGlasson.obj">Download File</a></td>
+        <td><a href="https://iopscience.iop.org/article/10.3847/PSJ/ac4963">McGlasson et al. (2022)</a></td>
+      </tr>
+      <tr model-published="true" radar-observed="true">
+        <td>(216) Kleopatra</td>
+        <td>MBA</td>
+        <td>M</td>
+        <td>310</td>
+        <td>122</td>
+        <td>5.38528</td>
+        <td><a href="https://echo.jpl.nasa.gov/asteroids/shapes/shapes.html">Available Here</a></td>
+        <td><a href="https://doi.org/10.1016/j.icarus.2018.04.002">Shepard et al. (2018)</a></td>
+      </tr>
+      <tr model-published="false" spacecraft-observed="true">
+        <td>(52246) Donaldjohanson</td>
+        <td>MBA</td>
+        <td>C</td>
+        <td>--</td>
+        <td>4.80 (estimated)</td>
+        <td>252 (NPA)</td>
+        <td>Not Public</td>
+        <td><a href="https://www.science.org/doi/10.1126/science.aec0503">Marchi et al. (2026)</a></td>
+      </tr>
+      <tr model-published="false" spacecraft-observed="true">
+        <td>(152830) Dinkinesh I Selam</td>
+        <td>MBA</td>
+        <td>S</td>
+        <td>--</td>
+        <td>--</td>
+        <td>52.67</td>
+        <td>--</td>
+        <td><a href="https://www.nature.com/articles/s41586-024-07378-0">Levison et al. (2024)</a></td>
+      </tr>
+      <tr model-published="true" spacecraft-observed="true">
+        <td>(486958) Arrokoth</td>
+        <td>KBO</td>
+        <td>--</td>
+        <td>38.0</td>
+        <td>19.9</td>
+        <td>15.938</td>
+        <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here</a></td>
+        <td>Porter et al. (2024)</td>
+      </tr>
+      <tr model-published="true" radar-observed="true" spacecraft-observed="true">
+        <td>(4179) Toutatis</td>
+        <td>NEA</td>
+        <td>S</td>
+        <td>4.25</td>
+        <td>2.44</td>
+        <td>178 (NPA)</td>
+        <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here (Radar model)</a></td>
+        <td><a href="https://doi.org/10.1016/S0019-1035(02)00042-8">Hudson et al. (2003)</a></td>
+      </tr>
+      <tr model-published="false" spacecraft-observed="true">
+        <td>(98943) Torifune</td>
+        <td>NEA</td>
+        <td>S <a href="https://doi.org/10.1051/0004-6361/202243587">(ref)</a></td>
+        <td>--</td>
+        <td>--</td>
+        <td>--</td>
+        <td>--</td>
+        <td><a href="https://www.jaxa.jp/press/2026/07/20260706-3_j.html">JAXA (2026)</a></td>
+      </tr>
+      <tr model-published="true" radar-observed="true">
+        <td>(8567) 1996 HW1</td>
+        <td>NEA</td>
+        <td>Sx</td>
+        <td>4.20</td>
+        <td>2.02</td>
+        <td>8.76243</td>
+        <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here</a></td>
+        <td><a href="https://doi.org/10.1016/j.icarus.2011.02.019">Magri et al. (2011)</a></td>
+      </tr>
+      <tr model-published="true" radar-observed="true" spacecraft-observed="true">
+        <td>(25143) Itokawa</td>
+        <td>NEA</td>
+        <td>S <a href="https://doi.org/10.1016/j.icarus.2004.07.022">(ref)</a></td>
+        <td>0.59</td>
+        <td>0.32</td>
+        <td>12.1323789</td>
+        <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here (Gaskell model)</a></td>
+        <td><a href="https://www.science.org/doi/10.1126/science.1126574">Demura et al. (2006)</a></td>
+      </tr>
+      <tr model-published="false" radar-observed="true">
+        <td>(85989) 1999 JD6</td>
+        <td>NEA</td>
+        <td>K</td>
+        <td>3.17</td>
+        <td>1.45</td>
+        <td>7.6643464</td>
+        <td>Not Public</td>
+        <td>Marshall (2017) Thesis</td>
+      </tr>
+      <tr model-published="true" spacecraft-observed="true">
+        <td>67P/Churyumov–Gerasimenko</td>
+        <td>Comet</td>
+        <td>--</td>
+        <td>4.68</td>
+        <td>3.30</td>
+        <td>--</td>
+        <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here</a></td>
+        <td><a href="https://doi.org/10.1051/0004-6361/201731798">Preusker et al. (2017)</a></td>
+      </tr>
+      <tr model-published="true" spacecraft-observed="true">
+        <td>103P/Hartley 2</td>
+        <td>Comet</td>
+        <td>--</td>
+        <td>2.57</td>
+        <td>1.15</td>
+        <td>16</td>
+        <td><a href="https://sbn.psi.edu/pds/shape-models/">Available Here</a></td>
+        <td><a href="https://doi.org/10.1016/j.icarus.2012.05.034">Thomas et al. (2013)</a></td>
+      </tr>
+      <tr model-published="false" radar-observed="true">
+        <td>(11066) Sigurd</td>
+        <td>NEA</td>
+        <td>S <a href="https://doi.org/10.1051/0004-6361/202243587">(ref)</a></td>
+        <td>4.46 </td>
+        <td>2.14</td>
+        <td>8.4958</td>
+        <td>Not Public</td>
+        <td><a href="https://doi.org/10.1093/mnras/staf371">Cannon et al. (2025)</a></td>
+      </tr>
+      <tr model-published="false" radar-observed="true">
+        <td>(523804) 2000 YF29</td>
+        <td>NEA</td>
+        <td>--</td>
+        <td>0.42 </td>
+        <td>0.3</td>
+        <td>6.14</td>
+        <td>Not Public</td>
+        <td><a href="https://doi.org/10.1093/mnras/staf371">Cannon et al. (2025)</a></td>
+      </tr>
+      <tr model-published="false" radar-observed="true">
+        <td>2004 XL14</td>
+        <td>NEA</td>
+        <td>--</td>
+        <td>0.30</td>
+        <td>0.21</td>
+        <td>17.0</td>
+        <td>Not Public</td>
+        <td><a href="https://doi.org/10.1093/mnras/staf371">Cannon et al. (2025)</a></td>
+      </tr>
+      <tr model-published="false" radar-observed="true">
+        <td>8P/Tuttle</td>
+        <td>NEA</td>
+        <td>--</td>
+        <td>--</td>
+        <td>10</td>
+        <td>--</td>
+        <td>Not Public</td>
+        <td><a href="https://doi.org/10.1016/j.icarus.2009.12.026">Harmon et al. (2010)</a></td>
+      </tr>
+    </tbody>
+    
+  </table>
 
-    </table>
-
-    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
-    <script src="https://cdn.datatables.net/2.3.8/js/dataTables.js"></script>
-    <script>
-        const numColumns = document.querySelectorAll('#data-table thead th').length;
-
-        // SORTING
-        const columnDefs = [
-            {
-            targets: 0,
-            render: function (data, type, row) {
-                if (type === 'sort') {
-                const match = data.match(/^\((\d+)\)/);
-                let group, num;
-
-                if (match) {
-                    group = 0;
-                    num = parseInt(match[1], 10);
-                } else if (data.includes('/')) {
-                    group = 2;
-                    num = 0;
-                } else {
-                    group = 1;
-                    num = 0;
-                }
-
-                const paddedNum = String(num).padStart(10, '0');
-                return `${group}_${paddedNum}_${data}`;
-                }
-                return data;
-            }
-            }
-        ];
-        // Automatically add a Name-column tiebreak to every OTHER column
-        for (let i = 1; i < numColumns; i++) {
-            columnDefs.push({ targets: i, orderData: [i, 0] });
-        }
-
-        $.fn.dataTable.ext.search.push(function (settings, data, dataIndex) {
-        const row = settings.aoData[dataIndex].nTr;
-
-        // Group 1: Publication status
-        const showPublished = document.getElementById('show-published').checked;
-        const showUnpublished = document.getElementById('show-unpublished').checked;
-        const isPublished = row.getAttribute('model-published') !== 'false';
-
-        const passesPublication =
-            (showPublished && isPublished) ||
-            (showUnpublished && !isPublished);
-        // Neither ticked -> both conditions false -> passesPublication is false -> row hidden
-
-        // Group 2: Observation method
-        const showRadar = document.getElementById('show-radar').checked;
-        const showSpacecraft = document.getElementById('show-spacecraft').checked;
-        const isRadar = row.getAttribute('radar-observed') === 'true';
-        const isSpacecraft = row.getAttribute('spacecraft-observed') === 'true';
-
-        const passesObservation =
-            (showRadar && isRadar) ||
-            (showSpacecraft && isSpacecraft);
-
-        return passesPublication && passesObservation;
-        });
-
-        const table = new DataTable('#data-table', {
-        pageLength: 25,
-        columnDefs: columnDefs
-        });
-
-        ['show-published', 'show-unpublished', 'show-radar', 'show-spacecraft'].forEach(id => {
-        document.getElementById(id).addEventListener('change', function () {
-            table.draw();
-        });
-        });
-    </script>
+  <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+  <script src="https://cdn.datatables.net/2.3.8/js/dataTables.js"></script>
+  <script src="table_manipulation.js"></script>
 </body>
+
 </html>

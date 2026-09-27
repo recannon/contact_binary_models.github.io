@@ -61,7 +61,14 @@ $.fn.dataTable.ext.search.push(function (settings, data, dataIndex) {
 
 const table = new DataTable('#data-table', {
     pageLength: 25,
-    columnDefs: columnDefs
+    columnDefs: columnDefs,
+    dom: 'B',   // 'B' puts the button toolbar above the table
+    buttons: [
+        {
+            extend: 'colvis',
+            text: 'Show/Hide Columns'
+        }
+    ],
 });
 
 ['show-published', 'show-unpublished', 'show-radar', 'show-spacecraft'].forEach(id => {
